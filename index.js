@@ -79,7 +79,7 @@ app.get('/stats', async (req, res) => {
                 console.error(err)
                 return res.status(500).json({
                     success: false,
-                    error: 'Could not retrieve stats'
+                    error: `Could not retrieve stats, ${err}`
                 })
             }
 
